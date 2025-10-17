@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/contador-de-cliques/static/css/main.6f5c9d43.css",
+    "main.js": "/contador-de-cliques/static/js/main.d0180fa7.js",
+    "static/js/453.54aeac2b.chunk.js": "/contador-de-cliques/static/js/453.54aeac2b.chunk.js",
+    "index.html": "/contador-de-cliques/index.html",
+    "main.6f5c9d43.css.map": "/contador-de-cliques/static/css/main.6f5c9d43.css.map",
+    "main.d0180fa7.js.map": "/contador-de-cliques/static/js/main.d0180fa7.js.map",
+    "453.54aeac2b.chunk.js.map": "/contador-de-cliques/static/js/453.54aeac2b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6f5c9d43.css",
+    "static/js/main.d0180fa7.js"
+  ]
+}
